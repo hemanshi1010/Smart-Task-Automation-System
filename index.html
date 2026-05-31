@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task Automation</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        button {
+            padding: 8px 16px;
+            margin-bottom: 15px;
+            cursor: pointer;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            color: #fff;
+        }
+
+        /* ============================= 8. Visual Feedback ======================================= */
+
+        .high {
+            background-color: green;
+        }
+
+        .medium {
+            background-color: blue;
+        }
+
+        .low {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== Dshboard Title ======================== -->
+
+    <h2>Smart Task Automation System</h2>
+
+    <!-- ==================== 7. Event Driven Interaction ================-->
+
+    <button id="processbtn">Process Tasks</button>
+
+    <!-- ==================== 6. UI Rendering =================== -->
+     <ul id="taskList"></ul>
+
+     <!-- =================== Script (place at bottom Or use DOMContentLoaded) ================== -->
+      <script src="script.js"></script>
+</body>
+
+</html>
